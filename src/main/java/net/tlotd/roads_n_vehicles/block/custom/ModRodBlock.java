@@ -26,7 +26,7 @@ public class ModRodBlock extends RodBlock implements SimpleWaterloggedBlock {
 
     public ModRodBlock(Properties properties) {
         super(properties);
-        this.registerDefaultState(this.defaultBlockState().setValue(FACING, Direction.NORTH).setValue(WATERLOGGED, false));
+        this.registerDefaultState(this.defaultBlockState().setValue(FACING, Direction.UP).setValue(WATERLOGGED, false));
     }
 
     @Override

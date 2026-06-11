@@ -94,8 +94,8 @@ public class ModBlocks {
     //public static final Block MANHOLE_COVER = registerBlock("manhole_cover",
     //        new ManholeCoverBlock(BlockBehaviour.Properties.of().mapColor(MapColor.COLOR_GRAY).requiresCorrectToolForDrops().strength(2.0F, 3.0F).speedFactor(1.25F), BlockSetType.POLISHED_BLACKSTONE));
 
-    //public static final Block IRON_ROD = registerBlock("iron_rod",
-    //        new ModRodBlock(BlockBehaviour.Properties.of().mapColor(MapColor.COLOR_GRAY).requiresCorrectToolForDrops().strength(5.0F, 6.0F).sound(SoundType.METAL).noOcclusion()));
+    public static final Block IRON_ROD = registerBlock("iron_rod",
+            new ModRodBlock(BlockBehaviour.Properties.of().mapColor(MapColor.COLOR_GRAY).requiresCorrectToolForDrops().strength(5.0F, 6.0F).sound(SoundType.METAL).noOcclusion()));
     public static final Block GUARDRAIL = registerBlock("guardrail",
             new GuardrailBlock(BlockBehaviour.Properties.of().mapColor(MapColor.COLOR_GRAY).requiresCorrectToolForDrops().strength(2.0F, 3.0F).sound(SoundType.METAL).noOcclusion()));
     public static final Block GUARDRAIL_OUTER_CORNER = registerBlock("guardrail_outer_corner",

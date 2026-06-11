@@ -83,7 +83,7 @@ public class ModItemGroups {
 
                         //output.accept(ModBlocks.MANHOLE_COVER);
 
-                        //output.accept(ModBlocks.IRON_ROD);
+                        output.accept(ModBlocks.IRON_ROD);
                         output.accept(ModBlocks.GUARDRAIL);
                         output.accept(ModBlocks.GUARDRAIL_OUTER_CORNER);
                         output.accept(ModBlocks.GUARDRAIL_INNER_CORNER);

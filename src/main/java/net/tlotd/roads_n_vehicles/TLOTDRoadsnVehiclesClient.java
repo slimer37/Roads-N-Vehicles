@@ -10,6 +10,7 @@ import net.tlotd.roads_n_vehicles.block.ModBlocks;
 import net.tlotd.roads_n_vehicles.block.custom.entity.ModBlockEntities;
 import net.tlotd.roads_n_vehicles.block.custom.entity.renderer.LicensePlateRenderer;
 import net.tlotd.roads_n_vehicles.block.custom.entity.renderer.TownSignRenderer;
+//import net.tlotd.roads_n_vehicles.entity.ModEntities;
 import net.tlotd.roads_n_vehicles.entity.ModEntities;
 import net.tlotd.roads_n_vehicles.entity.client.*;
 
@@ -30,21 +31,21 @@ public class TLOTDRoadsnVehiclesClient implements ClientModInitializer {
                 TownSignRenderer::new
         );
 
-        EntityRendererRegistry.register(
-                ModEntities.MUSCLE_CAR_FIRECHARGE,
-                MuscleCarFirechargeRenderer::new
-        );
-        EntityRendererRegistry.register(
-                ModEntities.MUSCLE_CAR_STALLION,
-                MuscleCarStallionRenderer::new
-        );
-        EntityModelLayerRegistry.registerModelLayer(
-                ModModelLayers.MUSCLE_CAR_FIRECHARGE,
-                MuscleCarFirechargeModel::createBodyLayer
-        );
-        EntityModelLayerRegistry.registerModelLayer(
-                ModModelLayers.MUSCLE_CAR_STALLION,
-                MuscleCarStallionModel::createBodyLayer
-        );
+//        EntityRendererRegistry.register(
+//                ModEntities.MUSCLE_CAR_FIRECHARGE,
+//                MuscleCarFirechargeRenderer::new
+//        );
+//        EntityRendererRegistry.register(
+//                ModEntities.MUSCLE_CAR_STALLION,
+//                MuscleCarStallionRenderer::new
+//        );
+//        EntityModelLayerRegistry.registerModelLayer(
+//                ModModelLayers.MUSCLE_CAR_FIRECHARGE,
+//                MuscleCarFirechargeModel::createBodyLayer
+//        );
+//        EntityModelLayerRegistry.registerModelLayer(
+//                ModModelLayers.MUSCLE_CAR_STALLION,
+//                MuscleCarStallionModel::createBodyLayer
+//        );
     }
 }

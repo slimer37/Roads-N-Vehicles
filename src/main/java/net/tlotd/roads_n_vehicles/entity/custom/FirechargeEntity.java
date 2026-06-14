@@ -11,6 +11,7 @@ public class FirechargeEntity extends VehicleEntity {
     }
     @Override
     public Item getDropItem() {
-        return ModItems.MUSCLE_CAR_FIRECHARGE;
+        return null;
+//        return ModItems.MUSCLE_CAR_FIRECHARGE;
     }
 }

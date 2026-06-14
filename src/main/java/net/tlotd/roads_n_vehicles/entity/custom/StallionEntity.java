@@ -11,6 +11,7 @@ public class StallionEntity extends VehicleEntity {
     }
     @Override
     public Item getDropItem() {
-        return ModItems.MUSCLE_CAR_STALLION;
+        return null;
+//        return ModItems.MUSCLE_CAR_STALLION;
     }
 }

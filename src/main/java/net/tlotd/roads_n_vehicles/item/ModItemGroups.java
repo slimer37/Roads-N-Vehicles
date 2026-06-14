@@ -300,17 +300,17 @@ public class ModItemGroups {
                             output.accept(ModItems.GAME_CARTRIDGE_1);
                         }
 
-                        output.accept(ModItems.ENGINE_V8_BIG_BLOCK);
-                        output.accept(ModItems.TRANSMISSION);
-                        output.accept(ModItems.LEATHER_SEAT);
-                        output.accept(ModItems.WHEEL);
-                        output.accept(ModItems.SUSPENSION);
-                        output.accept(ModItems.CHASSIS);
-                        output.accept(ModBlocks.LICENSE_PLATE);
-                        output.accept(ModItems.CAR_BODY_STALLION);
-                        output.accept(ModItems.CAR_BODY_FIRECHARGE);
-                        output.accept(ModItems.MUSCLE_CAR_STALLION);
-                        output.accept(ModItems.MUSCLE_CAR_FIRECHARGE);
+//                        output.accept(ModItems.ENGINE_V8_BIG_BLOCK);
+//                        output.accept(ModItems.TRANSMISSION);
+//                        output.accept(ModItems.LEATHER_SEAT);
+//                        output.accept(ModItems.WHEEL);
+//                        output.accept(ModItems.SUSPENSION);
+//                        output.accept(ModItems.CHASSIS);
+//                        output.accept(ModBlocks.LICENSE_PLATE);
+//                        output.accept(ModItems.CAR_BODY_STALLION);
+//                        output.accept(ModItems.CAR_BODY_FIRECHARGE);
+//                        output.accept(ModItems.MUSCLE_CAR_STALLION);
+//                        output.accept(ModItems.MUSCLE_CAR_FIRECHARGE);
 
                         output.accept(ModBlocks.PORTABLE_TRAFFIC_DELINEATOR);
                         output.accept(ModBlocks.PORTABLE_TRAFFIC_DELINEATOR_2);

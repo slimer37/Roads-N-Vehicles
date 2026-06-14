@@ -91,7 +91,7 @@ public class TownSignBlock extends SignBlock implements EntityBlock {
                     }
                     sign.setText(normalized);
                     player.awardStat(Stats.ITEM_USED.get(Items.NAME_TAG));
-                    level.playSound(null, pos, SoundEvents.ANVIL_USE, SoundSource.BLOCKS, 0.5f, 1.0f);
+                    level.playSound(null, pos, SoundEvents.WOOD_PLACE, SoundSource.BLOCKS, 0.5f, 1.0f);
                 }
             }
             return ItemInteractionResult.sidedSuccess(level.isClientSide);
